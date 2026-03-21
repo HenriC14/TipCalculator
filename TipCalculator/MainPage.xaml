@@ -34,6 +34,12 @@
                 
             </HorizontalStackLayout>
 
+            <Slider
+                Minimum="0"
+                Maximum="100"
+                SemanticProperties.Description="Porcentagem da gorjeta"
+                ValueChanged="Slider_ValueChanged"/>
+
             <HorizontalStackLayout>
                 <Label
                     Text="Valor da gorjeta:"
@@ -41,7 +47,7 @@
 
                 <Entry
                 x:Name="GorjetaEntry"
-                Placeholder="Digite a porcentagem da gorjeta"
+                Placeholder="Valor da gorjeta"
                 Keyboard="Numeric"
                 IsEnabled="False"/>
                 
@@ -79,10 +85,11 @@
 
                 <Entry
                 x:Name="ValorPessoasEntry"
-                Placeholder="Digite o valor por pessoas"
+                Placeholder="Valor por pessoa"
                 Keyboard="Numeric"
                 IsEnabled="False"/>
             </HorizontalStackLayout>
+
 
             <Button
                 x:Name="CalcularButton"
